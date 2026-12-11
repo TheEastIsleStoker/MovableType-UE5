@@ -1,0 +1,35 @@
+# Visual Studio / IDE
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.user
+*.DotSettings.user
+
+# Unreal Engine generated / build / cache folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Releases/
+*.pdb
+*.log
+*.tmp
+
+# Unused large Epic template packs (~780 MB); keep only StarterContent/Particles used by L_MovableType
+Content/FirstPersonArms/
+Content/FPWeapon/
+Content/StarterContent/*
+!Content/StarterContent/Particles/
+Content/Developers/
+
+# OS clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
